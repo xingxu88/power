@@ -1,1 +1,12 @@
-
+{
+    "api": {
+        "host": [
+            "https://love.rusticleaf.baby"
+        ],
+        "git": [
+            "https://raw.githubusercontent.com/f3vpn/f3/refs/heads/main/fullFile"
+        ],
+        "connreport": "https://re.orangejuice.baby/89076.php",
+        "greport": "https://ai.orangejuice.baby"
+    }
+}
